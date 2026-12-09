@@ -1,0 +1,11 @@
+These unmodified waveform, header, and annotation files are from the MIT-BIH
+Arrhythmia Database v1.0.0 by George Moody and Roger Mark, available through
+PhysioNet: https://physionet.org/content/mitdb/1.0.0/
+Dataset DOI: https://doi.org/10.13026/C2F305
+Database license: Open Data Commons Attribution License v1.0
+https://physionet.org/content/mitdb/view-license/1.0.0/
+Only the 44 records used in this experiment are redistributed.
+
+Original publication: Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia
+Database. IEEE Engineering in Medicine and Biology Magazine. 2001;20(3):45-50.
+https://doi.org/10.1109/51.932724
